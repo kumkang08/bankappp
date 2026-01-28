@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>전체계좌조회</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- 상단 헤더 -->
+  <div class="top-bar">
+    <span class="back" onclick="history.back()">←</span>
+    전체계좌조회
+  </div>
+
+  <!-- 탭 -->
+  <div class="tabs">
+    <div class="tab active">입출금</div>
+    <div class="tab">예적금</div>
+  </div>
+
+  <!-- 입출금 -->
+  <div class="section">
+    <div class="section-header">
+      <span>입출금 2</span>
+      <span class="total-money">0원</span>
+    </div>
+
+    <div class="account-card">
+      <div class="row">
+        <div>
+          <div class="account-title">우리꿈통장</div>
+          <div class="account-bank">우리</div>
+        </div>
+        <div class="account-money">0원</div>
+      </div>
+      <button class="single-btn">이체</button>
+    </div>
+
+    <div class="account-card">
+      <div class="row">
+        <div>
+          <div class="account-title">우리동네 사장님 통장</div>
+          <div class="account-bank">우리</div>
+        </div>
+        <div class="account-money">0원</div>
+      </div>
+      <button class="single-btn">이체</button>
+    </div>
+  </div>
+
+  <!-- 예적금 -->
+  <div class="section">
+    <div class="section-header">
+      <span>예적금 3</span>
+      <span class="total-money">8,800,000원</span>
+    </div>
+
+    <div class="account-card">
+      <div class="row">
+        <div>
+          <div class="account-title">우리 청년도약 계좌</div>
+          <div class="account-bank">만기일 2030.07.01</div>
+        </div>
+        <div class="account-money">4,900,000원</div>
+      </div>
+      <div class="dual-btn">
+        <button>저축관리</button>
+        <button class="primary">입금</button>
+      </div>
+    </div>
+
+    <div class="account-card">
+      <div class="row">
+        <div>
+          <div class="account-title">우리 WON적금</div>
+          <div class="account-bank">만기일 2026.06.17</div>
+        </div>
+        <div class="account-money">2,100,000원</div>
+      </div>
+      <div class="dual-btn">
+        <button>저축관리</button>
+        <button class="primary">입금</button>
+      </div>
+    </div>
+
+    <div class="account-card">
+      <div class="row">
+        <div>
+          <div class="account-title">우리 정기적금</div>
+          <div class="account-bank">만기일 2026.09.10</div>
+        </div>
+        <div class="account-money">1,200,000원</div>
+      </div>
+      <div class="dual-btn">
+        <button>저축관리</button>
+        <button class="primary">입금</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
